@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle">&#9776;</button>
+            <h1 class="header__title">Flashcards</h1>
+            <div class="header__actions">
+                <button class="button" disabled>Import</button>
+                <button class="button" disabled>Export</button>
+            </div>
+        </header>
+        <nav class="mobile-nav" id="mobile-nav">
+            <ul class="deck-list">
+                <li class="deck-list__item deck-list__item--active">
+                    <a href="#">Deck 1</a>
+                </li>
+                <li class="deck-list__item">
+                    <a href="#">Deck 2</a>
+                </li>
+            </ul>
+            <button class="button">+ New Deck</button>
+            <div class="header__actions">
+                <button class="button" disabled>Import</button>
+                <button class="button" disabled>Export</button>
+            </div>
+        </nav>
+
+
+        <aside class="sidebar">
+            <nav class="deck-list-nav">
+                <ul class="deck-list">
+                    <li class="deck-list__item deck-list__item--active">
+                        <a href="#">Deck 1</a>
+                    </li>
+                    <li class="deck-list__item">
+                        <a href="#">Deck 2</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="button button--full-width">+ New Deck</button>
+        </aside>
+
+        <main class="main-content">
+            <div class="main-content__toolbar">
+                <div class="card-counter">Card 3 of 20</div>
+                <div class="view-switcher">
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="shuffle-toggle" class="toggle-switch__input">
+                        <label for="shuffle-toggle" class="toggle-switch__label">Shuffle</label>
+                    </div>
+                    <div class="tabs">
+                        <button class="tabs__button tabs__button--active">Study</button>
+                        <button class="tabs__button">Edit</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-viewport">
+                <div class="card">
+                    <div class="card__face card__face--front">
+                        Front
+                    </div>
+                    <div class="card__face card__face--back" style="display: none;">
+                        Back
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-content__footer">
+                <button class="button button--large">Show Answer</button>
+                <button class="button button--large">I knew it</button>
+                <button class="button button--large">I forgot</button>
+            </div>
+
+            <div class="editor-view" style="display: none;">
+                <div class="editor-table">
+                    <div class="editor-table__row editor-table__row--header">
+                        <div class="editor-table__cell">Front</div>
+                        <div class="editor-table__cell">Back</div>
+                        <div class="editor-table__cell">Actions</div>
+                    </div>
+                    <div class="editor-table__row">
+                        <div class="editor-table__cell"><textarea class="textarea">Card 1 Front</textarea></div>
+                        <div class="editor-table__cell"><textarea class="textarea">Card 1 Back</textarea></div>
+                        <div class="editor-table__cell"><button class="button button--danger">Delete</button></div>
+                    </div>
+                    <div class="editor-table__row">
+                        <div class="editor-table__cell"><textarea class="textarea">Card 2 Front</textarea></div>
+                        <div class="editor-table__cell"><textarea class="textarea">Card 2 Back</textarea></div>
+                        <div class="editor-table__cell"><button class="button button--danger">Delete</button></div>
+                    </div>
+                </div>
+                <button class="button">+ Add Card</button>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
