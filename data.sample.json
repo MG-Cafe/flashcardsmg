@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Sample Deck: Capital Cities",
+    "cards": [
+      {
+        "front": "France",
+        "back": "Paris",
+        "correct": 0,
+        "incorrect": 0
+      },
+      {
+        "front": "Japan",
+        "back": "Tokyo",
+        "correct": 0,
+        "incorrect": 0
+      },
+      {
+        "front": "United Kingdom",
+        "back": "London",
+        "correct": 0,
+        "incorrect": 0
+      }
+    ]
+  }
+]

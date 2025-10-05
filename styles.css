@@ -1,0 +1,96 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+.hidden {
+    display: none;
+}
+
+#controls {
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #ddd;
+}
+
+#controls button, #controls input {
+    margin-right: 10px;
+}
+
+#app {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+ul#deck-list {
+    list-style: none;
+    padding: 0;
+}
+
+ul#deck-list li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#card-container {
+    border: 1px solid #ccc;
+    padding: 20px;
+    height: 200px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+}
+
+#card-front, #card-back {
+    position: absolute;
+    backface-visibility: hidden;
+    transition: transform 0.6s;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#card-back {
+    transform: rotateY(180deg);
+}
+
+.flipped #card-front {
+    transform: rotateY(180deg);
+}
+
+.flipped #card-back {
+    transform: rotateY(360deg);
+}
+
+#edit-deck-form input {
+    display: block;
+    margin-bottom: 10px;
+    width: calc(100% - 20px);
+    padding: 8px;
+}
+
+.card-editor {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.card-editor textarea {
+    width: 50%;
+    height: 60px;
+}

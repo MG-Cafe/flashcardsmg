@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Flashcards</h1>
+
+    <div id="controls">
+        <button id="export-json-btn">Export to JSON</button>
+        <label for="import-json-input">Import from JSON:</label>
+        <input type="file" id="import-json-input" accept=".json">
+        <label for="import-csv-input">Import from CSV:</label>
+        <input type="file" id="import-csv-input" accept=".csv">
+    </div>
+
+    <div id="app">
+        <div id="deck-list-view">
+            <h2>Decks</h2>
+            <ul id="deck-list"></ul>
+            <button id="create-deck-btn">Create New Deck</button>
+        </div>
+
+        <div id="editor-view" class="hidden">
+            <h2 id="editor-deck-name"></h2>
+            <form id="edit-deck-form">
+                <input type="text" id="deck-name-input" placeholder="Deck Name">
+                <div id="card-editor-list"></div>
+                <button type="button" id="add-card-btn">Add Card</button>
+                <button type="submit">Save Deck</button>
+                <button type="button" id="cancel-edit-btn">Cancel</button>
+                <button type="button" id="reset-stats-btn">Reset Stats</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
