@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="deck-list-container">
+            <h2>Decks</h2>
+            <ul id="deck-list"></ul>
+            <button id="add-deck-btn">Add Deck</button>
+            <button id="import-btn">Import</button>
+            <button id="export-json-btn">Export JSON</button>
+            <input type="file" id="import-file-input" style="display: none;" accept=".json,.csv">
+        </div>
+        <div id="main-view">
+            <div id="study-view" class="view" style="display: none;">
+                <div id="card-container">
+                    <div id="card-front"></div>
+                    <div id="card-back" style="display: none;"></div>
+                </div>
+                <button id="show-answer-btn">Show Answer</button>
+                <div id="answer-buttons" style="display: none;">
+                    <button id="knew-it-btn">I knew it</button>
+                    <button id="forgot-it-btn">I forgot</button>
+                </div>
+                 <p>Cards left: <span id="cards-left"></span></p>
+            </div>
+            <div id="editor-view" class="view" style="display: none;">
+                <h2>Deck Editor</h2>
+                <div id="deck-editor-controls">
+                    <input type="text" id="deck-name-input" placeholder="Deck Name">
+                    <button id="save-deck-name-btn">Save Name</button>
+                    <button id="delete-deck-btn">Delete Deck</button>
+                    <button id="study-deck-btn">Study Deck</button>
+                </div>
+                <h3>Cards</h3>
+                <ul id="card-list"></ul>
+                <div id="card-editor">
+                    <input type="text" id="card-front-input" placeholder="Card Front">
+                    <input type="text" id="card-back-input" placeholder="Card Back">
+                    <button id="save-card-btn">Save Card</button>
+                    <button id="cancel-edit-card-btn" style="display: none;">Cancel</button>
+                </div>
+            </div>
+             <div id="welcome-view" class="view">
+                <h1>Welcome to Flashcards</h1>
+                <p>Select a deck to start studying or create a new one.</p>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

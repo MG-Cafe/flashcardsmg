@@ -1,0 +1,65 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+#app {
+    display: flex;
+    width: 800px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+#deck-list-container {
+    width: 200px;
+    padding: 10px;
+    border-right: 1px solid #ccc;
+}
+
+#deck-list {
+    list-style: none;
+    padding: 0;
+}
+
+#deck-list li {
+    padding: 8px;
+    cursor: pointer;
+}
+
+#deck-list li.active {
+    background-color: #e0e0e0;
+}
+
+#main-view {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.view {
+    width: 100%;
+}
+
+#card-container {
+    border: 1px solid #ccc;
+    padding: 20px;
+    min-height: 100px;
+    margin-bottom: 20px;
+}
+
+#card-editor input {
+    display: block;
+    width: calc(100% - 10px);
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+#card-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+}
